@@ -1,0 +1,67 @@
+# Olá, eu sou o Mateus 👋
+
+**Product Designer e UX Engineer** à frente da [Maw Tech](https://www.mawtech.com.br). Trabalho com análise de produto e UX, consultoria e design systems. Desenho a experiência e também coloco ela no ar: sites, sistemas sob medida e apps, inclusive para órgãos públicos.
+
+[🌐 mateuswestin.com](https://mateuswestin.com/) · [💼 LinkedIn](https://www.linkedin.com/in/mechamomateus) · [🏢 mawtech.com.br](https://www.mawtech.com.br)
+
+> Os repositórios com o sufixo `-showcase` são vitrines públicas: descrição, telas e stack de cada projeto. O código-fonte é privado.
+
+## Produtos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/MateusWestin/uruz-showcase"><img src="https://github.com/MateusWestin/uruz-showcase/raw/main/docs/screenshots/3-home.webp" width="140" align="right" alt="Uruz"></a>
+
+### ᚢ [Uruz](https://github.com/MateusWestin/uruz-showcase)
+App de treino de musculação (PWA) com motor próprio de prescrição e progressão de cargas. Funciona offline e sincroniza com a nuvem.
+
+`JavaScript` `PWA` `Neon Postgres` `Vercel`
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/MateusWestin/fehu-app-showcase"><img src="https://github.com/MateusWestin/fehu-app-showcase/raw/main/docs/screenshots/1-painel-mobile.webp" width="140" align="right" alt="Fehu"></a>
+
+### ᚠ [Fehu](https://github.com/MateusWestin/fehu-app-showcase)
+Controle financeiro para pessoa física e jurídica no mesmo lugar: receitas, despesas, cartões e investimentos, organizados por mês.
+
+`Next.js` `React` `TypeScript` `Neon Postgres`
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ᛈ [Perthro](https://github.com/MateusWestin/perthro-showcase)
+Analisador estatístico da Lotofácil e do Dia de Sorte, com score de dezenas por machine learning, cobertura máxima e fechamentos.
+
+`Python` `Streamlit` `scikit-learn`
+
+<a href="https://github.com/MateusWestin/perthro-showcase"><img src="https://github.com/MateusWestin/perthro-showcase/raw/main/docs/screenshots/1-inicio.webp" alt="Perthro"></a>
+</td>
+<td width="50%" valign="top">
+
+### 🌑 [Dark Flow](https://github.com/MateusWestin/dark-flow-showcase)
+Extensão do Chrome que envia prompts em lote no Google Flow, espera cada imagem e baixa tudo numerado.
+
+`JavaScript` `Chrome Extension MV3`
+
+<a href="https://github.com/MateusWestin/dark-flow-showcase"><img src="https://github.com/MateusWestin/dark-flow-showcase/raw/main/docs/screenshots/2-rodando.webp" width="260" alt="Dark Flow"></a>
+</td>
+</tr>
+</table>
+
+## Sites
+
+| | Projeto | Stack |
+|---|---|---|
+| <img src="https://github.com/MateusWestin/maw-tech-site-showcase/raw/main/docs/screenshots/1-home.webp" width="220"> | **[Maw Tech](https://github.com/MateusWestin/maw-tech-site-showcase)**<br>Site da minha consultoria de design e tecnologia | Astro, TypeScript |
+| <img src="https://github.com/MateusWestin/portfolio-showcase/raw/main/docs/screenshots/1-home.webp" width="220"> | **[Portfólio](https://github.com/MateusWestin/portfolio-showcase)**<br>Meus estudos de caso de UX/UI e produto | React, Vite, GSAP |
+| <img src="https://github.com/MateusWestin/alfameta-site-showcase/raw/main/docs/screenshots/1-home.webp" width="220"> | **[Alfameta Sistemas](https://github.com/MateusWestin/alfameta-site-showcase)**<br>Software para agronegócio e construção civil | Next.js, Tailwind, GSAP |
+| <img src="https://github.com/MateusWestin/grupo-rmcom-site-showcase/raw/main/docs/screenshots/1-home.webp" width="220"> | **[Grupo RM Com](https://github.com/MateusWestin/grupo-rmcom-site-showcase)**<br>Agência de marketing e comunicação de Atibaia | Astro, TypeScript |
+| <img src="https://github.com/MateusWestin/idea-site-showcase/raw/main/docs/screenshots/1-home.webp" width="220"> | **[IDEA Atibaia](https://github.com/MateusWestin/idea-site-showcase)**<br>Instituto de Desenvolvimento Empresarial de Atibaia | Next.js, Tailwind, GSAP |
+| <img src="https://github.com/MateusWestin/ebookvb/raw/main/docs/screenshots/1-home.webp" width="220"> | **[Não existe botão mágico](https://github.com/MateusWestin/ebookvb)**<br>Landing page do meu e-book · [ver no ar](https://ebookvb.vercel.app) | React, Vite, shadcn/ui |
+| <img src="https://github.com/MateusWestin/briefing-site-interativo-showcase/raw/main/docs/screenshots/1-contato.webp" width="220"> | **[Briefing interativo](https://github.com/MateusWestin/briefing-site-interativo-showcase)**<br>Formulário que a Maw Tech usa antes de começar um site | HTML, CSS, JavaScript |
+| <img src="https://github.com/MateusWestin/websitemawtech-showcase/raw/main/docs/screenshots/home.webp" width="220"> | **[Maw Tech v1](https://github.com/MateusWestin/websitemawtech-showcase)**<br>Primeira versão do site, do Figma para React | React, Vite |
+
+## Ferramentas do dia a dia
+
+`Figma` `Design Systems` `UX Research` `TypeScript` `React` `Next.js` `Astro` `Python` `Postgres` `GSAP` `Tailwind CSS` `IA aplicada`
